@@ -1,0 +1,9 @@
+Stock Portfolio Details
+------------------------
+AAPL - Quantity: 180, Investment: 32400
+TSLA - Quantity: 250, Investment: 62500
+GOOG - Quantity: 140, Investment: 19600
+AMZN - Quantity: 150, Investment: 22500
+MSFT - Quantity: 320, Investment: 102400
+
+Total Investment Value = 239400
